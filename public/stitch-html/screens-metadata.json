@@ -1,0 +1,115 @@
+{
+  "projectId": "2681636757829849509",
+  "projectTitle": "MHOCR AI",
+  "downloadDate": "2026-02-10",
+  "screens": [
+    {
+      "id": "b06652ab2c01485598f1a8de0928282f",
+      "filename": "landing-page",
+      "title": "AI OCR & LLM Extraction Landing Page",
+      "component": "LandingPage",
+      "route": "/",
+      "priority": 1,
+      "tier": 1,
+      "dimensions": {
+        "width": 2560,
+        "height": 3016
+      },
+      "files": {
+        "html": "/stitch-html/landing-page.html",
+        "screenshot": "/images/screens/landing-page.png"
+      },
+      "category": "landing"
+    },
+    {
+      "id": "7b846fd5212d42549c5d91a68e8cf47f",
+      "filename": "file-management-main",
+      "title": "File Management & OCR Trigger",
+      "component": "FileManagementMain",
+      "route": "/file-management",
+      "priority": 2,
+      "tier": 1,
+      "dimensions": {
+        "width": 2560,
+        "height": 2708
+      },
+      "files": {
+        "html": "/stitch-html/file-management-main.html",
+        "screenshot": "/images/screens/file-management-main.png"
+      },
+      "category": "file-management"
+    },
+    {
+      "id": "6e592506c00249a6acd18d5ed3976bd2",
+      "filename": "file-management-list",
+      "title": "File Management & OCR Trigger",
+      "component": "FileManagementList",
+      "route": "/file-management/list",
+      "priority": 3,
+      "tier": 1,
+      "dimensions": {
+        "width": 2560,
+        "height": 2180
+      },
+      "files": {
+        "html": "/stitch-html/file-management-list.html",
+        "screenshot": "/images/screens/file-management-list.png"
+      },
+      "category": "file-management"
+    },
+    {
+      "id": "b6947a37abd94be8a433922abc949811",
+      "filename": "ocr-results",
+      "title": "OCR Detailed Result Viewer",
+      "component": "OcrResults",
+      "route": "/ocr/results",
+      "priority": 4,
+      "tier": 1,
+      "dimensions": {
+        "width": 2560,
+        "height": 2048
+      },
+      "files": {
+        "html": "/stitch-html/ocr-results.html",
+        "screenshot": "/images/screens/ocr-results.png"
+      },
+      "category": "ocr-results"
+    },
+    {
+      "id": "2d17b9ccedd94624812aeeca2b7f77e5",
+      "filename": "analytics-dashboard",
+      "title": "Analytics Dashboard Overview",
+      "component": "AnalyticsDashboard",
+      "route": "/analytics",
+      "priority": 5,
+      "tier": 1,
+      "dimensions": {
+        "width": 2560,
+        "height": 2328
+      },
+      "files": {
+        "html": "/stitch-html/analytics-dashboard.html",
+        "screenshot": "/images/screens/analytics-dashboard.png"
+      },
+      "category": "analytics"
+    },
+    {
+      "id": "7f6588e18db340a886c77856e61881e7",
+      "filename": "settings",
+      "title": "Settings & Data Management",
+      "component": "Settings",
+      "route": "/settings",
+      "priority": 6,
+      "tier": 1,
+      "dimensions": {
+        "width": 2560,
+        "height": 3796
+      },
+      "files": {
+        "html": "/stitch-html/settings.html",
+        "screenshot": "/images/screens/settings.png"
+      },
+      "category": "settings"
+    }
+  ]
+}

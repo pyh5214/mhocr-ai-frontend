@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  mhocr-frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: mhocr-ai-frontend
+    ports:
+      - "3001:3001"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    networks:
+      - mhocr-network
+
+networks:
+  mhocr-network:
+    driver: bridge

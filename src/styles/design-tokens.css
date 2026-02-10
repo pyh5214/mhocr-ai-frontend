@@ -1,0 +1,227 @@
+/**
+ * MHOCR AI Design Tokens
+ *
+ * Stitch 프로젝트의 디자인 시스템을 CSS 변수로 정의
+ * 모든 컴포넌트에서 이 토큰을 사용하여 일관성 유지
+ */
+
+:root {
+  /* ========================================
+     Colors - Dark Mode (Primary)
+     ======================================== */
+
+  /* Primary Brand Color */
+  --color-primary: #137fec;
+  --color-primary-hover: #0e6cd0;
+  --color-primary-active: #0a5bb8;
+  --color-primary-focus: rgba(19, 127, 236, 0.2);
+
+  /* Background Colors */
+  --color-background: #0a0a0a;
+  --color-background-secondary: #141414;
+  --color-surface: #1a1a1a;
+  --color-surface-hover: #222222;
+  --color-surface-elevated: #2a2a2a;
+
+  /* Text Colors */
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b0b0b0;
+  --color-text-tertiary: #808080;
+  --color-text-disabled: #4a4a4a;
+
+  /* Border Colors */
+  --color-border: #2a2a2a;
+  --color-border-hover: #3a3a3a;
+  --color-border-focus: var(--color-primary);
+
+  /* Status Colors */
+  --color-success: #10b981;
+  --color-success-bg: rgba(16, 185, 129, 0.1);
+  --color-warning: #f59e0b;
+  --color-warning-bg: rgba(245, 158, 11, 0.1);
+  --color-error: #ef4444;
+  --color-error-bg: rgba(239, 68, 68, 0.1);
+  --color-info: #3b82f6;
+  --color-info-bg: rgba(59, 130, 246, 0.1);
+
+  /* ========================================
+     Typography
+     ======================================== */
+
+  /* Font Family */
+  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans',
+    'Helvetica Neue', sans-serif;
+  --font-family-mono: 'SF Mono', 'Monaco', 'Inconsolata', 'Fira Code',
+    'Fira Mono', 'Roboto Mono', monospace;
+
+  /* Font Sizes */
+  --font-size-xs: 0.75rem;     /* 12px */
+  --font-size-sm: 0.875rem;    /* 14px */
+  --font-size-base: 1rem;      /* 16px */
+  --font-size-lg: 1.125rem;    /* 18px */
+  --font-size-xl: 1.25rem;     /* 20px */
+  --font-size-2xl: 1.5rem;     /* 24px */
+  --font-size-3xl: 1.875rem;   /* 30px */
+  --font-size-4xl: 2.25rem;    /* 36px */
+  --font-size-5xl: 3rem;       /* 48px */
+
+  /* Font Weights */
+  --font-weight-light: 300;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+  --font-weight-extrabold: 800;
+
+  /* Line Heights */
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.75;
+  --line-height-loose: 2;
+
+  /* ========================================
+     Spacing
+     ======================================== */
+
+  --spacing-unit: 8px;
+  --spacing-0: 0;
+  --spacing-1: calc(var(--spacing-unit) * 0.5);  /* 4px */
+  --spacing-2: var(--spacing-unit);               /* 8px */
+  --spacing-3: calc(var(--spacing-unit) * 1.5);  /* 12px */
+  --spacing-4: calc(var(--spacing-unit) * 2);    /* 16px */
+  --spacing-5: calc(var(--spacing-unit) * 2.5);  /* 20px */
+  --spacing-6: calc(var(--spacing-unit) * 3);    /* 24px */
+  --spacing-8: calc(var(--spacing-unit) * 4);    /* 32px */
+  --spacing-10: calc(var(--spacing-unit) * 5);   /* 40px */
+  --spacing-12: calc(var(--spacing-unit) * 6);   /* 48px */
+  --spacing-16: calc(var(--spacing-unit) * 8);   /* 64px */
+  --spacing-20: calc(var(--spacing-unit) * 10);  /* 80px */
+  --spacing-24: calc(var(--spacing-unit) * 12);  /* 96px */
+
+  /* ========================================
+     Border Radius
+     ======================================== */
+
+  --border-radius: 8px;
+  --border-radius-sm: 4px;
+  --border-radius-lg: 12px;
+  --border-radius-xl: 16px;
+  --border-radius-2xl: 24px;
+  --border-radius-full: 9999px;
+
+  /* ========================================
+     Shadows
+     ======================================== */
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-base: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px -1px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -2px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+  --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+
+  /* ========================================
+     Transitions
+     ======================================== */
+
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 300ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slower: 500ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* ========================================
+     Z-Index
+     ======================================== */
+
+  --z-index-base: 0;
+  --z-index-dropdown: 1000;
+  --z-index-sticky: 1020;
+  --z-index-fixed: 1030;
+  --z-index-modal-backdrop: 1040;
+  --z-index-modal: 1050;
+  --z-index-popover: 1060;
+  --z-index-tooltip: 1070;
+  --z-index-toast: 1080;
+
+  /* ========================================
+     Layout
+     ======================================== */
+
+  --layout-max-width: 2560px;
+  --layout-content-width: 1280px;
+  --layout-narrow-width: 768px;
+
+  --sidebar-width: 280px;
+  --navbar-height: 64px;
+
+  /* ========================================
+     Saturation Level
+     (Stitch specific - affects color vibrancy)
+     ======================================== */
+
+  --saturation-level: 2;
+
+  /* ========================================
+     Breakpoints (for reference in JS)
+     ======================================== */
+
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 2560px;
+}
+
+/* ========================================
+   Dark Mode Class
+   ======================================== */
+
+.dark {
+  color-scheme: dark;
+}
+
+/* ========================================
+   Light Mode (Optional - Future Use)
+   ======================================== */
+
+.light {
+  color-scheme: light;
+
+  /* Override colors for light mode if needed */
+  --color-background: #ffffff;
+  --color-background-secondary: #f9fafb;
+  --color-surface: #f3f4f6;
+  --color-text-primary: #111827;
+  --color-text-secondary: #4b5563;
+  --color-text-tertiary: #9ca3af;
+  --color-border: #e5e7eb;
+}
+
+/* ========================================
+   Utility Classes
+   ======================================== */
+
+.text-primary {
+  color: var(--color-text-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.bg-surface {
+  background-color: var(--color-surface);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.rounded {
+  border-radius: var(--border-radius);
+}
+
+.transition {
+  transition: all var(--transition-base);
+}
